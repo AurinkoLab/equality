@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gender Equality Plan (GEP) 2026–2028 — AurinkoLab ry</title>
+    <meta name="description" content="Official Gender Equality Plan (GEP) 2026–2028 of Aurinkolab ry (Y-tunnus 3431482-5). Our commitment to equal opportunities, diversity, and safer spaces.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; scroll-behavior: smooth; }
+
+        body {
+            margin: 0;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #F4F2EA;
+            color: #3A3831;
+            overflow-x: hidden;
+        }
+
+        .heading-font { font-family: 'Space Grotesk', sans-serif; }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+
+        @media print {
+            nav, .no-print { display: none !important; }
+            body { background-color: #FFFFFF; }
+            .reveal { opacity: 1 !important; transform: none !important; }
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-[#EBE7D9] selection:text-[#3A3831]">
+
+    <!-- Top Banner -->
+    <div class="bg-[#EBE7D9] text-xs md:text-sm py-2.5 px-4 text-center border-b border-[#D8D3C4] no-print">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-center items-center gap-2.5 md:gap-4 font-medium text-[#5C594E] tracking-wide">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F4F2EA] border border-[#D8D3C4] font-semibold tracking-wider uppercase text-[10px]">
+                Official Governance Document
+            </span>
+            <span class="hidden sm:inline text-[#D8D3C4]">•</span>
+            <span>Aurinkolab ry • Business ID (Y-tunnus): <strong class="text-[#3A3831]">3431482-5</strong></span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-[#F4F2EA]/90 backdrop-blur-md border-b border-[#D8D3C4]">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="https://aurinkolab.fi" class="flex items-center space-x-3">
+                    <div class="w-11 h-11 bg-[#EBE7D9] rounded-xl border border-[#D8D3C4] flex items-center justify-center font-bold text-[#3A3831] text-2xl">
+                        A
+                    </div>
+                    <span class="heading-font font-bold text-2xl tracking-tight text-[#3A3831]">Aurinko<span class="font-normal">Lab</span>
+                        <span class="block text-[8px] tracking-[.3em] text-[#5C594E] uppercase -mt-1">Build • Tinker • Race</span>
+                    </span>
+                </a>
+
+                <div class="hidden md:flex items-center space-x-5 lg:space-x-7 font-semibold text-[#5C594E] text-sm">
+                    <a href="#purpose" class="hover:text-[#3A3831] transition-colors">Commitment</a>
+                    <a href="#governance" class="hover:text-[#3A3831] transition-colors">Governance</a>
+                    <a href="#action-plan" class="hover:text-[#3A3831] transition-colors">Action Plan</a>
+                    <a href="#approval" class="hover:text-[#3A3831] transition-colors">Approval</a>
+                    <button onclick="window.print()" class="bg-[#EBE7D9] hover:bg-[#D8D3C4] border border-[#D8D3C4] text-[#3A3831] px-5 py-2.5 rounded-xl font-bold transition-all cursor-pointer">
+                        Print / Save PDF
+                    </button>
+                </div>
+
+                <!-- Mobile hamburger -->
+                <button id="menu-btn" class="md:hidden flex flex-col justify-between w-8 h-6 focus:outline-none" aria-label="Open menu" aria-expanded="false">
+                    <span class="block w-8 h-0.5 bg-[#3A3831] transition-all duration-300"></span>
+                    <span class="block w-8 h-0.5 bg-[#3A3831] transition-all duration-300"></span>
+                    <span class="block w-8 h-0.5 bg-[#3A3831] transition-all duration-300"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-[#F4F2EA] border-b border-[#D8D3C4] absolute w-full">
+            <div class="flex flex-col space-y-4 p-6 font-semibold text-[#5C594E]">
+                <a href="#purpose" class="hover:text-[#3A3831]">Commitment</a>
+                <a href="#governance" class="hover:text-[#3A3831]">Governance</a>
+                <a href="#action-plan" class="hover:text-[#3A3831]">Action Plan</a>
+                <a href="#approval" class="hover:text-[#3A3831]">Approval</a>
+                <button onclick="window.print()" class="bg-[#EBE7D9] text-[#3A3831] border border-[#D8D3C4] px-4 py-3 rounded-xl text-center font-bold">
+                    Print / Save PDF
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-16 pb-12 px-6 max-w-6xl mx-auto text-center reveal">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#EBE7D9] border border-[#D8D3C4] text-[11px] font-bold uppercase tracking-[.18em] text-[#5C594E] mb-6">
+            Tasa-arvo- ja yhdenvertaisuussuunnitelma
+        </div>
+
+        <h1 class="heading-font text-4xl sm:text-5xl md:text-6xl font-extrabold text-[#3A3831] tracking-tight leading-[1.06] mb-6">
+            Gender Equality Plan
+        </h1>
+
+        <p class="text-lg md:text-xl text-[#5C594E] max-w-3xl mx-auto leading-relaxed font-normal">
+            Ensuring equal opportunities, inclusive engineering spaces, and non-discrimination across all Aurinkolab ry programs, governance, and community initiatives.
+        </p>
+
+        <div class="mt-8 flex flex-wrap justify-center gap-3 text-[10px] font-bold tracking-[.18em] uppercase text-[#827D70]">
+            <span>Tasa-arvolaki 609/1986</span> • <span>Yhdenvertaisuuslaki 1325/2014</span> • <span>Horizon Europe Aligned</span>
+        </div>
+    </header>
+
+    <!-- Metadata Summary Card -->
+    <section class="py-6 px-6 max-w-6xl mx-auto reveal">
+        <div class="bg-[#EBE7D9] border border-[#D8D3C4] rounded-3xl p-8 md:p-10">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="border-b sm:border-b-0 sm:border-r border-[#D8D3C4] pb-5 sm:pb-0 sm:pr-6">
+                    <div class="text-xs uppercase tracking-wider font-bold text-[#827D70]">Organization / Yhdistys</div>
+                    <div class="text-xl font-bold text-[#3A3831] heading-font mt-1">Aurinkolab ry</div>
+                    <div class="text-xs text-[#5C594E] mt-1">Finland</div>
+                </div>
+
+                <div class="border-b lg:border-b-0 lg:border-r border-[#D8D3C4] pb-5 sm:pb-0 sm:pr-6">
+                    <div class="text-xs uppercase tracking-wider font-bold text-[#827D70]">Business ID / Y-tunnus</div>
+                    <div class="text-xl font-bold text-[#3A3831] heading-font mt-1">3431482-5</div>
+                    <div class="text-xs text-[#5C594E] mt-1">Registered Association</div>
+                </div>
+
+                <div class="border-b sm:border-b-0 sm:border-r border-[#D8D3C4] pb-5 sm:pb-0 sm:pr-6">
+                    <div class="text-xs uppercase tracking-wider font-bold text-[#827D70]">Validity / Voimassaolo</div>
+                    <div class="text-xl font-bold text-[#3A3831] heading-font mt-1">2026–2028</div>
+                    <div class="text-xs text-[#5C594E] mt-1">Reviewed annually</div>
+                </div>
+
+                <div>
+                    <div class="text-xs uppercase tracking-wider font-bold text-[#827D70]">Board Approval</div>
+                    <div class="text-xl font-bold text-[#3A3831] heading-font mt-1">15 Dec 2026</div>
+                    <div class="text-xs text-[#5C594E] mt-1">Board Resolution</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Purpose & Governance Grid -->
+    <section id="purpose" class="py-8 px-6 max-w-6xl mx-auto reveal">
+        <div class="grid lg:grid-cols-2 gap-8">
+            <!-- Section 1 -->
+            <div class="bg-[#F4F2EA] rounded-3xl p-8 md:p-10 border border-[#D8D3C4]">
+                <span class="inline-block bg-[#EBE7D9] border border-[#D8D3C4] px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider text-[#5C594E] mb-4">
+                    01 • Tarkoitus ja sitoutuminen
+                </span>
+                <h2 class="heading-font text-2xl font-bold text-[#3A3831] mb-4">
+                    Purpose &amp; Commitment
+                </h2>
+                <p class="text-[#5C594E] leading-relaxed text-sm md:text-base mb-4">
+                    Aurinkolab ry is committed to promoting gender equality, diversity, and non-discrimination across all its activities, governance, workshops, and community collaborations.
+                </p>
+                <p class="text-[#5C594E] leading-relaxed text-sm md:text-base">
+                    In alignment with the Finnish Act on Equality between Women and Men (<em>Tasa-arvolaki 609/1986</em>), the Non-Discrimination Act (<em>Yhdenvertaisuuslaki 1325/2014</em>), and European Commission standards, this Gender Equality Plan (GEP) establishes concrete principles and actions to ensure equal opportunities for all board members, staff, mentors, volunteers, and participants regardless of gender, gender identity, or gender expression.
+                </p>
+            </div>
+
+            <!-- Section 2 -->
+            <div id="governance" class="bg-[#EBE7D9] rounded-3xl p-8 md:p-10 border border-[#D8D3C4]">
+                <span class="inline-block bg-[#F4F2EA] border border-[#D8D3C4] px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider text-[#5C594E] mb-4">
+                    02 • Vastuut ja resurssit
+                </span>
+                <h2 class="heading-font text-2xl font-bold text-[#3A3831] mb-4">
+                    Governance &amp; Resources
+                </h2>
+                <ul class="space-y-4 text-[#5C594E] text-sm md:text-base">
+                    <li class="border-l-2 border-[#D8D3C4] pl-4">
+                        <strong class="block text-[#3A3831] font-bold">Overall Responsibility</strong>
+                        The Board of Aurinkolab ry holds ultimate accountability for implementing, monitoring, and updating this plan.
+                    </li>
+                    <li class="border-l-2 border-[#D8D3C4] pl-4">
+                        <strong class="block text-[#3A3831] font-bold">Equality Contact Person (Tasa-arvovastaava)</strong>
+                        The Board designates an Equality Contact Person responsible for monitoring compliance, collecting feedback, and handling any concerns confidentially.
+                    </li>
+                    <li class="border-l-2 border-[#D8D3C4] pl-4">
+                        <strong class="block text-[#3A3831] font-bold">Dedicated Resources</strong>
+                        Aurinkolab ry allocates dedicated volunteer/staff hours and project budget lines for equality onboarding, accessible communications, and inclusive hands-on learning environments.
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Data Collection -->
+    <section class="py-6 px-6 max-w-6xl mx-auto reveal">
+        <div class="bg-[#F4F2EA] rounded-3xl p-8 md:p-10 border border-[#D8D3C4]">
+            <div class="grid md:grid-cols-12 gap-8 items-center">
+                <div class="md:col-span-5">
+                    <span class="inline-block bg-[#EBE7D9] border border-[#D8D3C4] px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider text-[#5C594E] mb-4">
+                        03 • Tiedonkeruu ja seuranta
+                    </span>
+                    <h2 class="heading-font text-2xl font-bold text-[#3A3831] mb-3">
+                        Data Collection &amp; Monitoring
+                    </h2>
+                    <p class="text-sm text-[#5C594E] leading-relaxed">
+                        To track progress transparently while strictly respecting GDPR and participant privacy, Aurinkolab ry reviews anonymized, disaggregated indicators annually.
+                    </p>
+                </div>
+                <div class="md:col-span-7 grid sm:grid-cols-3 gap-4">
+                    <div class="bg-[#EBE7D9] border border-[#D8D3C4] rounded-2xl p-5">
+                        <div class="text-xs font-extrabold uppercase tracking-wider text-[#827D70] mb-2">Leadership</div>
+                        <p class="text-sm text-[#3A3831] font-medium">Gender balance within the Board, mentors, and project leads.</p>
+                    </div>
+                    <div class="bg-[#EBE7D9] border border-[#D8D3C4] rounded-2xl p-5">
+                        <div class="text-xs font-extrabold uppercase tracking-wider text-[#827D70] mb-2">Participation</div>
+                        <p class="text-sm text-[#3A3831] font-medium">Demographics across workshops, youth programs, and grants.</p>
+                    </div>
+                    <div class="bg-[#EBE7D9] border border-[#D8D3C4] rounded-2xl p-5">
+                        <div class="text-xs font-extrabold uppercase tracking-wider text-[#827D70] mb-2">Feedback</div>
+                        <p class="text-sm text-[#3A3831] font-medium">Anonymous annual surveys on inclusion, safety, and equal treatment.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Action Plan Table -->
+    <section id="action-plan" class="py-8 px-6 max-w-6xl mx-auto reveal">
+        <div class="bg-[#EBE7D9] border border-[#D8D3C4] rounded-3xl p-8 md:p-10">
+            <span class="inline-block bg-[#F4F2EA] border border-[#D8D3C4] px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider text-[#5C594E] mb-4">
+                04 • Painopistealueet ja toimenpiteet
+            </span>
+            <h2 class="heading-font text-2xl md:text-3xl font-bold text-[#3A3831] mb-2">
+                Priority Areas &amp; Action Plan
+            </h2>
+            <p class="text-sm text-[#5C594E] mb-8">
+                Concrete measures implemented across Aurinkolab ry operations for 2026–2028.
+            </p>
+
+            <div class="overflow-x-auto rounded-2xl border border-[#D8D3C4] bg-[#F4F2EA]">
+                <table class="w-full text-left border-collapse text-sm">
+                    <thead>
+                        <tr class="bg-[#EBE7D9]/70 border-b border-[#D8D3C4] text-[#3A3831]">
+                            <th class="py-4 px-5 font-bold heading-font w-1/4">Focus Area</th>
+                            <th class="py-4 px-5 font-bold heading-font w-2/5">Planned Actions</th>
+                            <th class="py-4 px-5 font-bold heading-font w-1/3">Indicator / Target</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-[#D8D3C4] text-[#5C594E]">
+                        <tr>
+                            <td class="py-4 px-5 align-top font-bold text-[#3A3831]">
+                                1. Leadership &amp; Decision-Making
+                            </td>
+                            <td class="py-4 px-5 align-top">
+                                Ensure balanced gender representation in the Board, project steering groups, and public representation (panels, demos, community events).
+                            </td>
+                            <td class="py-4 px-5 align-top">
+                                Aiming for at least a 40/60 gender balance across leadership and speaker lineups.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 px-5 align-top font-bold text-[#3A3831]">
+                                2. Recruitment &amp; Open Calls
+                            </td>
+                            <td class="py-4 px-5 align-top">
+                                Use gender-neutral, welcoming language in all open calls for participants, mentors, contractors, and volunteers; apply transparent selection criteria.
+                            </td>
+                            <td class="py-4 px-5 align-top">
+                                All open calls reviewed for inclusive wording prior to publication.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 px-5 align-top font-bold text-[#3A3831]">
+                                3. Work-Life Balance &amp; Culture
+                            </td>
+                            <td class="py-4 px-5 align-top">
+                                Offer flexible scheduling, hybrid/remote participation options for board and planning meetings, and family-friendly timings.
+                            </td>
+                            <td class="py-4 px-5 align-top">
+                                Hybrid participation available for all regular organizational meetings.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 px-5 align-top font-bold text-[#3A3831]">
+                                4. Awareness &amp; Capacity Building
+                            </td>
+                            <td class="py-4 px-5 align-top">
+                                Conduct an annual onboarding and awareness session on unconscious bias, inclusive STEM/DIY facilitation, and equality principles for mentors and leads.
+                            </td>
+                            <td class="py-4 px-5 align-top">
+                                At least 1 training session held annually and included in new member onboarding.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 px-5 align-top font-bold text-[#3A3831]">
+                                5. Prevention of Harassment &amp; Safer Spaces
+                            </td>
+                            <td class="py-4 px-5 align-top">
+                                Enforce a zero-tolerance policy toward sexual harassment and gender-based discrimination; apply Safer Space Principles (<em>Turvallisemman tilan periaatteet</em>) at all workshops and events.
+                            </td>
+                            <td class="py-4 px-5 align-top">
+                                Safer Space rules communicated at every program launch; confidential reporting channel active.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Reporting & Official Sign-Off -->
+    <section id="approval" class="py-8 px-6 max-w-6xl mx-auto reveal">
+        <div class="bg-[#3A3831] text-[#F4F2EA] rounded-3xl p-8 md:p-12">
+            <div class="mb-8">
+                <span class="inline-block bg-[#F4F2EA]/10 border border-[#F4F2EA]/25 px-3.5 py-1 rounded-full text-[10px] font-extrabold tracking-[.18em] uppercase mb-4">
+                    05 • Seuranta ja hyväksyntä
+                </span>
+                <h2 class="heading-font text-2xl md:text-3xl font-bold mb-4">
+                    Reporting, Review &amp; Official Sign-Off
+                </h2>
+                <p class="text-[#F4F2EA]/80 text-sm md:text-base leading-relaxed max-w-4xl">
+                    This Gender Equality Plan is publicly accessible on the official website of Aurinkolab ry. The Board reviews progress against the indicators annually in connection with the annual report (<em>toimintakertomus</em>) and updates the action plan every two years or whenever major organizational changes occur.
+                </p>
+            </div>
+
+            <!-- Two Signatures Grid -->
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Signature 1: Chairperson -->
+                <div class="bg-[#F4F2EA]/5 border border-[#F4F2EA]/20 rounded-2xl p-6 md:p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="text-[10px] font-extrabold uppercase tracking-[.18em] text-[#F4F2EA]/55">
+                            Chairperson of the Board / Hallituksen puheenjohtaja
+                        </div>
+                        <div class="heading-font text-2xl font-bold text-[#F4F2EA] mt-2">
+                            Tony Poppel
+                        </div>
+                        <div class="text-xs text-[#F4F2EA]/75 mt-1">
+                            Aurinkolab ry (Y-tunnus: 3431482-5)
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-4 border-t border-[#F4F2EA]/15 flex justify-between items-end text-xs text-[#F4F2EA]/70">
+                        <span>Signature / Allekirjoitus</span>
+                        <span>15 December 2026</span>
+                    </div>
+                </div>
+
+                <!-- Signature 2: Vice Chairperson -->
+                <div class="bg-[#F4F2EA]/5 border border-[#F4F2EA]/20 rounded-2xl p-6 md:p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="text-[10px] font-extrabold uppercase tracking-[.18em] text-[#F4F2EA]/55">
+                            Vice Chairperson of the Board / Hallituksen varapuheenjohtaja
+                        </div>
+                        <div class="heading-font text-2xl font-bold text-[#F4F2EA] mt-2">
+                            Nalatiya Rozhnova
+                        </div>
+                        <div class="text-xs text-[#F4F2EA]/75 mt-1">
+                            Aurinkolab ry (Y-tunnus: 3431482-5)
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-4 border-t border-[#F4F2EA]/15 flex justify-between items-end text-xs text-[#F4F2EA]/70">
+                        <span>Signature / Allekirjoitus</span>
+                        <span>15 December 2026</span>
+                    </div>
+                </div>
+            </div>
+
+            <p class="text-[#F4F2EA]/60 text-xs mt-6">
+                Approved by resolution of the Board of Aurinkolab ry (Hallituksen kokous) on 15 December 2026 (15.12.2026), Finland.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-[#D8D3C4] py-10 px-6 text-center text-[#827D70] text-sm mt-12">
+        <div class="max-w-7xl mx-auto space-y-2">
+            <p class="font-semibold text-[#5C594E]">&copy; 2026 Aurinkolab ry • Business ID (Y-tunnus): 3431482-5</p>
+            <p class="text-xs">Gender Equality Plan (2026–2028) • Public Governance Document</p>
+        </div>
+    </footer>
+
+<script>
+    // Scroll reveal logic
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Mobile menu toggle
+    const btn = document.getElementById("menu-btn");
+    const menu = document.getElementById("mobile-menu");
+    if (btn && menu) {
+        const lines = btn.querySelectorAll("span");
+        btn.addEventListener("click", () => {
+            const opened = menu.classList.toggle("hidden");
+            btn.setAttribute("aria-expanded", String(!opened));
+            lines[0].classList.toggle("rotate-45");
+            lines[0].classList.toggle("translate-y-2");
+            lines[1].classList.toggle("opacity-0");
+            lines[2].classList.toggle("-rotate-45");
+            lines[2].classList.toggle("-translate-y-2");
+        });
+        menu.querySelectorAll("a").forEach(link => {
+            link.addEventListener("click", () => menu.classList.add("hidden"));
+        });
+    }
+</script>
+
+</body>
+</html>
